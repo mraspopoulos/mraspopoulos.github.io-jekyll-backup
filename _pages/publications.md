@@ -35,6 +35,14 @@ table {
 <table><tr><td style="background-color: #f2f2f2; font-size: 24px;"><strong>2026</strong></td></tr></table>
 
 <img src="/images/conference_icon.png" width="80" >
+**M. Raspopoulos**, I.Ioannou and N.Paspallis,  **Wi-Fi FTM Versus UWB for 3D Indoor Positioning** *IEEE Computers, Software, and Applications Conference (COMPSAC 2026) *, Madrid, Spain, July 7-10, 2026, [Accepted - To be presented]
+<!-- [<img src="/images/link_icon.png" width="20" >](https://ieeexplore.ieee.org/abstract/document/11293297)
+[<img src="/images/googlescholar_icon.png" width="20" >](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5UUd8nYAAAAJ&sortby=pubdate&citation_for_view=5UUd8nYAAAAJ:GnPB-g6toBAC)
+[<img src="/images/pdf_link_icon.ico" width="20" >](/files/final_paper_1127854_td5gery5nfafgkke_v2.pdf)  -->
+
+
+
+<img src="/images/conference_icon.png" width="80" >
 L. Nisiotis and **M. Raspopoulos**,  **VRadioSim: A GPU-Based Ray Tracing Simulator for Real-Time Wireless Propagation Visualisation in Virtual Reality** *IEEE Computers, Software, and Applications Conference (COMPSAC 2026) *, Madrid, Spain, July 7-10, 2026, [Accepted - To be presented]
 <!-- [<img src="/images/link_icon.png" width="20" >](https://ieeexplore.ieee.org/abstract/document/11293297)
 [<img src="/images/googlescholar_icon.png" width="20" >](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5UUd8nYAAAAJ&sortby=pubdate&citation_for_view=5UUd8nYAAAAJ:GnPB-g6toBAC)
